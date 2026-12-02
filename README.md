@@ -1,3 +1,5 @@
+<p align="right"><strong>English</strong> | <a href="README.ja.md">日本語</a></p>
+
 # Ikigai Work
 
 ### 🏆 1st Place · Tokyo International Business Contest 2026
