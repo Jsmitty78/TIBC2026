@@ -7,7 +7,7 @@
 
 Turning a workplace problem into a business concept, a basic MVP, and a winning pitch in one weekend.
 
-![Our team receiving the first-place award](assets/first-place-award.jpg)
+<a href="assets/first-place-award.jpg"><img src="assets/first-place-award.jpg" alt="Our team receiving the first-place award" width="480"></a>
 
 ## The project
 
@@ -64,7 +64,7 @@ At the proposed price, a 500-person company would pay **¥3 million per year**. 
 
 We also identified practical adoption challenges: employee trust, privacy, participation, workplace culture, and integration with HR processes. The proposed next step was to test the concept through pilots and evaluate engagement, retention, and customer conversion.
 
-![Presenting the market opportunity and business case](assets/business-case.jpg)
+<a href="assets/business-case.jpg"><img src="assets/business-case.jpg" alt="Presenting the market opportunity and business case" width="480"></a>
 
 ## Team
 
@@ -74,7 +74,7 @@ We also identified practical adoption challenges: employee trust, privacy, parti
 
 **Mentor:** Taichi Kanaoka
 
-![Our team presenting Ikigai Work](assets/team-pitch.jpg)
+<a href="assets/team-pitch.jpg"><img src="assets/team-pitch.jpg" alt="Our team presenting Ikigai Work" width="480"></a>
 
 ## Why this belongs in my portfolio
 
